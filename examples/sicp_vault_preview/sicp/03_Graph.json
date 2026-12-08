@@ -1,0 +1,446 @@
+{
+  "entities": [
+    "a-plus-abs-b",
+    "abs",
+    "absolute-value",
+    "according",
+    "alan-perlis",
+    "alexandria",
+    "alyssa",
+    "another",
+    "any",
+    "applicative-order",
+    "apply",
+    "are",
+    "ben",
+    "built-in",
+    "but",
+    "compound",
+    "cube-root",
+    "declarative",
+    "delighted",
+    "design",
+    "despite",
+    "does",
+    "else",
+    "english",
+    "evaluate",
+    "even",
+    "figure",
+    "good-enough",
+    "here",
+    "heron",
+    "high-level",
+    "how",
+    "imagine",
+    "indeed",
+    "instead",
+    "interpreted",
+    "lisp",
+    "mit-scheme",
+    "newton",
+    "next",
+    "normal-order",
+    "one",
+    "pascal",
+    "prefix",
+    "pretty-print",
+    "procedural",
+    "procedures",
+    "read-eval-print",
+    "running",
+    "scheme",
+    "self-evident",
+    "sqrt",
+    "sqrt-iter",
+    "tree",
+    "use",
+    "viewing"
+  ],
+  "edges": [
+    {
+      "subject": "Imagine",
+      "predicate": "is discussed with",
+      "object": "Lisp",
+      "source_uri": "book://sicp/ch1/sec1.1.1/p7",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Lisp",
+      "predicate": "is discussed with",
+      "object": "One",
+      "source_uri": "book://sicp/ch1/sec1.1.1/p8",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "One",
+      "predicate": "is discussed with",
+      "object": "Prefix",
+      "source_uri": "book://sicp/ch1/sec1.1.1/p15",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Even",
+      "predicate": "is discussed with",
+      "object": "read-eval-print",
+      "source_uri": "book://sicp/ch1/sec1.1.1/p25",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Lisp",
+      "predicate": "is discussed with",
+      "object": "Scheme",
+      "source_uri": "book://sicp/ch1/sec1.1.2/p27",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Indeed",
+      "predicate": "is discussed with",
+      "object": "Lisp",
+      "source_uri": "book://sicp/ch1/sec1.1.2/p33",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Apply",
+      "predicate": "is discussed with",
+      "object": "Evaluate",
+      "source_uri": "book://sicp/ch1/sec1.1.3/p36",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Figure",
+      "predicate": "is discussed with",
+      "object": "Viewing",
+      "source_uri": "book://sicp/ch1/sec1.1.3/p40",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Figure",
+      "predicate": "is discussed with",
+      "object": "Tree",
+      "source_uri": "book://sicp/ch1/sec1.1.3/p41",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "built-in",
+      "predicate": "is discussed with",
+      "object": "Next",
+      "source_uri": "book://sicp/ch1/sec1.1.3/p42",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Compound",
+      "predicate": "is discussed with",
+      "object": "Indeed",
+      "source_uri": "book://sicp/ch1/sec1.1.4/p70",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "According",
+      "predicate": "is discussed with",
+      "object": "Instead",
+      "source_uri": "book://sicp/ch1/sec1.1.5/p91",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "applicative-order",
+      "predicate": "is discussed with",
+      "object": "normal-order",
+      "source_uri": "book://sicp/ch1/sec1.1.5/p96",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "applicative-order",
+      "predicate": "is discussed with",
+      "object": "Lisp",
+      "source_uri": "book://sicp/ch1/sec1.1.5/p97",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "absolute-value",
+      "predicate": "is discussed with",
+      "object": "Another",
+      "source_uri": "book://sicp/ch1/sec1.1.6/p107",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Else",
+      "predicate": "is discussed with",
+      "object": "English",
+      "source_uri": "book://sicp/ch1/sec1.1.6/p109",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "absolute-value",
+      "predicate": "is discussed with",
+      "object": "Here",
+      "source_uri": "book://sicp/ch1/sec1.1.6/p110",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "a-plus-abs-b",
+      "predicate": "is discussed with",
+      "object": "Use",
+      "source_uri": "book://sicp/ch1/sec1.1.6/p129",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "applicative-order",
+      "predicate": "is discussed with",
+      "object": "Ben",
+      "source_uri": "book://sicp/ch1/sec1.1.6/p130",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "But",
+      "predicate": "is discussed with",
+      "object": "Procedures",
+      "source_uri": "book://sicp/ch1/sec1.1.7/p131",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "How",
+      "predicate": "is discussed with",
+      "object": "Newton",
+      "source_uri": "book://sicp/ch1/sec1.1.7/p136",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "good-enough",
+      "predicate": "is discussed with",
+      "object": "sqrt-iter",
+      "source_uri": "book://sicp/ch1/sec1.1.7/p140",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Pascal",
+      "predicate": "is discussed with",
+      "object": "Sqrt-iter",
+      "source_uri": "book://sicp/ch1/sec1.1.7/p151",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Alyssa",
+      "predicate": "is discussed with",
+      "object": "Delighted",
+      "source_uri": "book://sicp/ch1/sec1.1.7/p152",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Design",
+      "predicate": "is discussed with",
+      "object": "Does",
+      "source_uri": "book://sicp/ch1/sec1.1.7/p153",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "cube-root",
+      "predicate": "is discussed with",
+      "object": "Newton",
+      "source_uri": "book://sicp/ch1/sec1.1.7/p154",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "But",
+      "predicate": "is discussed with",
+      "object": "Sqrt",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p155",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Figure",
+      "predicate": "is discussed with",
+      "object": "Procedural",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p157",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "good-enough",
+      "predicate": "is discussed with",
+      "object": "Indeed",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p158",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "good-enough",
+      "predicate": "is discussed with",
+      "object": "self-evident",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p164",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "good-enough",
+      "predicate": "is discussed with",
+      "object": "Running",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p166",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "good-enough",
+      "predicate": "is discussed with",
+      "object": "Good-enough",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p169",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "good-enough",
+      "predicate": "is discussed with",
+      "object": "sqrt-iter",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p171",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "good-enough",
+      "predicate": "is discussed with",
+      "object": "sqrt-iter",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p172",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "good-enough",
+      "predicate": "is discussed with",
+      "object": "sqrt-iter",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p173",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "But",
+      "predicate": "is discussed with",
+      "object": "good-enough",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p174",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "good-enough",
+      "predicate": "is discussed with",
+      "object": "sqrt-iter",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p175",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Abs",
+      "predicate": "is discussed with",
+      "object": "Alan Perlis",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p177",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Are",
+      "predicate": "is discussed with",
+      "object": "Does",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p178",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Lisp",
+      "predicate": "is discussed with",
+      "object": "pretty-print",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p180",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Alan Perlis",
+      "predicate": "is discussed with",
+      "object": "Lisp",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p181",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Alan Perlis",
+      "predicate": "is discussed with",
+      "object": "Lisp",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p185",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Despite",
+      "predicate": "is discussed with",
+      "object": "Indeed",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p189",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "normal-order",
+      "predicate": "is discussed with",
+      "object": "Scheme",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p190",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Any",
+      "predicate": "is discussed with",
+      "object": "Interpreted",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p191",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Declarative",
+      "predicate": "is discussed with",
+      "object": "high-level",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p194",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Alexandria",
+      "predicate": "is discussed with",
+      "object": "Heron",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p195",
+      "confidence": 0.55,
+      "qid": null
+    },
+    {
+      "subject": "Lisp",
+      "predicate": "is discussed with",
+      "object": "MIT Scheme",
+      "source_uri": "book://sicp/ch1/sec1.1.8/p197",
+      "confidence": 0.55,
+      "qid": null
+    }
+  ]
+}

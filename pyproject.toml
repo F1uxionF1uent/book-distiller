@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "book-distiller"
+version = "0.1.0"
+description = "Local-first book distillation into searchable, verifiable knowledge and agent skills."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "F1uxion F1uent"}]
+dependencies = [
+  "pydantic>=2.7", "typer>=0.12", "rich>=13.7", "httpx>=0.27",
+  "beautifulsoup4>=4.12", "lxml>=5.0", "pyyaml>=6.0"
+]
+
+[project.optional-dependencies]
+pdf = ["docling>=2.0", "ebooklib>=0.18"]
+vec = ["sqlite-vec>=0.1.6"]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+book-distiller = "book_distiller.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/book_distiller"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["B008", "E501"]
